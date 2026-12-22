@@ -1,10 +1,16 @@
-# Resilience Testing of Celery: An Experimental Approach Using Fault Injection
+# Celery Chaos — resilience experiments
 
-This repository is a companion page for the following project:
+What happens to a Celery worker pool when you inject controlled CPU, memory and network faults under load? This repo is the experimental setup behind my UFPE thesis and the SAST 2025 paper "Teste de Resiliência do Celery" (https://doi.org/10.5753/sast.2025.14465).
 
-> Resilience Testing of Celery: An Experimental Approach Using Fault Injection
+- Fault injection harness for CPU/memory/network pressure
+- Workload generation and recovery-time measurement
+- Finding: with the right configuration, Celery maintains processing continuity and recovers well even under high demand
 
-It contains all the material required for replicating our experiments, including: the architecture, Docker-related files, the Celery tasks, and fault injection mechanisms, as well as supplementary tools. Some additional results, not included in the main documentation for the sake of space, are also provided.
+The same concerns show up in the production async systems I build: task prioritization, retries, and observability for data pipelines.
+
+---
+
+This repository is a companion page for the project **Resilience Testing of Celery: An Experimental Approach Using Fault Injection**. It contains all the material required for replicating our experiments, including: the architecture, Docker-related files, the Celery tasks, and fault injection mechanisms, as well as supplementary tools. Some additional results, not included in the main documentation for the sake of space, are also provided.
 
 ## Experiment Results and Data
 
